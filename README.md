@@ -308,6 +308,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/pdf/2611.33315)| 2026 | Arxiv
 | [Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging](https://arxiv.org/pdf/2611.18891)| 2026 | Arxiv |PaliGemma-3B
 | [CrossMean: Model Merging by Pairing Merged and Expert Activations](https://arxiv.org/pdf/2610.14762)| 2026 | Arxiv |
 | [αTransfer: Coefficient Transfer for Efficient Model Merging](https://arxiv.org/pdf/2610.07819)| 2026 | Arxiv |Qwen3-0.6B, Qwen3-1.7B, Qwen3-4B
@@ -355,6 +356,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: |:----: |
+| [Task Singular Vectors go Functional: Model Merging in the Data Metric](https://arxiv.org/pdf/2611.35082)| 2026  |Arxiv  |
 | [HR-Merge: Model Merging with Headroom-Weighted Residual Refinement](https://arxiv.org/pdf/2611.27377)| 2026  |Arxiv  |LLaMA-3 8B
 | [Robust and Efficient Continual Model Merging via Global Singular Subspace Separation and Restoration](https://arxiv.org/pdf/2611.10881)| 2026  |Arxiv  | LLaVA-1.5-7B 
 | [Joint Null-Space Projection for Data-Free Model Merging](https://arxiv.org/pdf/2611.17103)| 2026 | Arxiv |
@@ -458,6 +460,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Dynamic Model Merging with Multi-Layer Aggregated Routing Evidence](https://arxiv.org/pdf/2611.28855)| 2026 | Arxiv |
 | [UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization](https://arxiv.org/abs/2611.20767)| 2026 | Arxiv |Qwen3-VL-8B
 | [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/pdf/2606.26902)| 2026 | Arxiv |
 | [Training-free Task Classification for Multi-Task Model Merging](https://arxiv.org/pdf/2606.22589)| 2026 | Arxiv |
@@ -515,6 +518,8 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [The Marauder’s Map: Bézier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling](https://arxiv.org/pdf/2611.33353)| 2026 | Arxiv  |
+| [Change Partners at Every Layer: Balanced Random Regrouping for Model Merging](https://arxiv.org/pdf/2611.33308)| 2026 | Arxiv  |Qwen2-VL-7B
 | [Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/pdf/2611.25000)| 2026 | Arxiv  |
 | [When Are Nearby Experts Composable? Cross-Task Model Merging in Neural Thickets](https://arxiv.org/pdf/2611.11177)| 2026 | Arxiv  |Qwen2.5-7B, Llama-3.1-8B, OLMo 3-7B
 | [A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic](https://arxiv.org/pdf/2610.07990)| 2026 | Arxiv  |Qwen3-0.6B, Qwen3-1.7B, Qwen3-4B
