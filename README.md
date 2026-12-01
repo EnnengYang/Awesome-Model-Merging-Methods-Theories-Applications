@@ -780,6 +780,7 @@ Thanks!
   | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
   | --------------- | :----: | :----: | :----: |
   | [SuperAI: Merging Capabilities Across Heterogeneous Foundation Models](https://arxiv.org/pdf/2610.15322)| 2026 | Arxiv | Llama-3.2-3B, Qwen2.5-3B, and Pythia-2.8B
+  | [Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/pdf/2610.04272)| 2026 | Arxiv | Qwen3-8B, Qwen3-1.7B, Qwen3.5-4B-Base, Ministral-3-3B-Instruct |
   | [Exploring Heterogeneous Model Merging Approach for Complex Knowledge Transfer](https://arxiv.org/pdf/2609.39369)| 2026 | Arxiv | Qwen3-Reranker-8B and Qwen3- Embedding-8B, SkyworkReward-V2-Qwen3-8B，Qwen3- Coder-30B-A3B-Instruct
   | [On Emergent Capabilities and Model Merging](https://arxiv.org/pdf/2609.24504)| 2026 | Arxiv |Qwen2.5-14B, Llama-3.1-8B
   | [Signature-Guided Capacity Occupancy for Dense Expert Merging](https://arxiv.org/pdf/2608.09201)| 2026 | Arxiv |Llama-3.2-3B, Llama-3.1-8B-Instruct, Gemma-2-2B-it
