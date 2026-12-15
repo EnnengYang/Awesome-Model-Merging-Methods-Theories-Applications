@@ -220,6 +220,7 @@ Thanks!
 ##### Others
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning](https://arxiv.org/pdf/2612.09279)| 2026 |UniReps  | Llama 3.1 8B and Qwen 2.5 3B
 | [A Spectral Framework for Universal Proxy Regularization in Model Merging](https://arxiv.org/pdf/2611.17728)| 2026 |Arxiv |
 | [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/pdf/2611.25430)| 2026 |Arxiv |
 | [CAMFT: Conflict-Aware Mergeable Fine-Tuning for Large Language Models](https://arxiv.org/pdf/2609.22253)| 2026 |Arxiv |  Llama-3.1-8B-Instruct
@@ -308,6 +309,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Spectral Components Require Distinct Coefficients in Model Merging](https://arxiv.org/pdf/2612.05565)| 2026 | Arxiv|Llama-3.2-3B
 | [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/pdf/2611.33315)| 2026 | Arxiv
 | [Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging](https://arxiv.org/pdf/2611.18891)| 2026 | Arxiv |PaliGemma-3B
 | [CrossMean: Model Merging by Pairing Merged and Expert Activations](https://arxiv.org/pdf/2610.14762)| 2026 | Arxiv |
@@ -356,6 +358,8 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: |:----: |
+| [MOST: Model Merging via Orthogonal Space Transformation](https://arxiv.org/pdf/2612.07596)| 2026  |Arxiv  | Llama-3-8B
+| [Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging](https://arxiv.org/pdf/2612.13282)| 2026  |Arxiv  |
 | [Task Singular Vectors go Functional: Model Merging in the Data Metric](https://arxiv.org/pdf/2611.35082)| 2026  |Arxiv  |
 | [HR-Merge: Model Merging with Headroom-Weighted Residual Refinement](https://arxiv.org/pdf/2611.27377)| 2026  |Arxiv  |LLaMA-3 8B
 | [Robust and Efficient Continual Model Merging via Global Singular Subspace Separation and Restoration](https://arxiv.org/pdf/2611.10881)| 2026  |Arxiv  | LLaVA-1.5-7B 
@@ -460,6 +464,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [TS-Merging: Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting](https://arxiv.org/pdf/2612.12700)| 2026 | Arxiv |
 | [Dynamic Model Merging with Multi-Layer Aggregated Routing Evidence](https://arxiv.org/pdf/2611.28855)| 2026 | Arxiv |
 | [UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization](https://arxiv.org/abs/2611.20767)| 2026 | Arxiv |Qwen3-VL-8B
 | [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/pdf/2606.26902)| 2026 | Arxiv |
@@ -779,6 +784,7 @@ Thanks!
 
   | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
   | --------------- | :----: | :----: | :----: |
+  | [PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models](https://arxiv.org/pdf/2611.39813)| 2026 | Arxiv | Phi-4 Mutant Ministral Qwen3-4B
   | [SuperAI: Merging Capabilities Across Heterogeneous Foundation Models](https://arxiv.org/pdf/2610.15322)| 2026 | Arxiv | Llama-3.2-3B, Qwen2.5-3B, and Pythia-2.8B
   | [Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/pdf/2610.04272)| 2026 | Arxiv | Qwen3-8B, Qwen3-1.7B, Qwen3.5-4B-Base, Ministral-3-3B-Instruct |
   | [Exploring Heterogeneous Model Merging Approach for Complex Knowledge Transfer](https://arxiv.org/pdf/2609.39369)| 2026 | Arxiv | Qwen3-Reranker-8B and Qwen3- Embedding-8B, SkyworkReward-V2-Qwen3-8B，Qwen3- Coder-30B-A3B-Instruct
@@ -929,6 +935,9 @@ Thanks!
 
   | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
   | --------------- | :----: | :----: | :----: |
+  | [LoRAccord: Label-Free Model Merging of LoRA Adapters for Vision-Language Models Trained on Data That Cannot Be Shared](https://arxiv.org/pdf/2611.35640)| 2026 | Arxiv |Gemma-4-31B
+  | [Tracing Perceptual Transfer in Vision-Language Models via Model Merging](https://arxiv.org/pdf/2612.05958)| 2026 | Arxiv |  LLaVA-8B, InternVL-8B, Qwen-VL-7B
+  | [M2-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](https://arxiv.org/pdf/2612.21671)| 2026 | Arxiv | Kimi-VL-A3B-Instruct and DeepSeek-VL2- Tiny
   | [Preserve to Expand: Source-Aware Adaptation and Model Merging for Multilingual LLM-Based ASR](https://arxiv.org/pdf/2610.35846)| 2026 | Arxiv | 
   | [Tracing and Coordinating Cross-Layer Influence for Multimodal Model Merging](https://arxiv.org/pdf/2609.12897)| 2026 | Arxiv | Qwen3-VL-8B
   | [AgentPatch: Coarse-to-Fine Weak-Task Repair for Merging Agentic Multimodal Large Language Models](https://arxiv.org/pdf/2608.06699)| 2026 | Arxiv | Qwen2.5-VL-7B, MMSearch-R1-7B, GUI-Owl-7B, DeepEyes-7B
@@ -1359,6 +1368,8 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Model Soups for the Real World: Merging Specialists Across Data Partitions](https://arxiv.org/pdf/2612.08664)| 2026  |Arxiv  |
+| [LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR–RADAR 3D Detection](https://arxiv.org/pdf/2612.21097)| 2026  |Arxiv  |
 | [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/pdf/2610.13053)| 2026  |Arxiv  |
 | [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/pdf/2610.08604)| 2026  |Arxiv  |
 | [Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management](https://arxiv.org/pdf/2609.27050)| 2026  |Arxiv  |
