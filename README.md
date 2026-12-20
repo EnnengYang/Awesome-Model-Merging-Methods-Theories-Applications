@@ -358,6 +358,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: |:----: |
+| [Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking](https://arxiv.org/pdf/2612.25108)| 2026  |Arxiv  |
 | [MOST: Model Merging via Orthogonal Space Transformation](https://arxiv.org/pdf/2612.07596)| 2026  |Arxiv  | Llama-3-8B
 | [Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging](https://arxiv.org/pdf/2612.13282)| 2026  |Arxiv  |
 | [Task Singular Vectors go Functional: Model Merging in the Data Metric](https://arxiv.org/pdf/2611.35082)| 2026  |Arxiv  |
@@ -1368,6 +1369,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [How Language Structure Shapes Cross-Lingual Model Merging](https://arxiv.org/pdf/2612.27812)| 2026  |Arxiv  | Qwen3-1.7B-Base
 | [Model Soups for the Real World: Merging Specialists Across Data Partitions](https://arxiv.org/pdf/2612.08664)| 2026  |Arxiv  |
 | [LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR–RADAR 3D Detection](https://arxiv.org/pdf/2612.21097)| 2026  |Arxiv  |
 | [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/pdf/2610.13053)| 2026  |Arxiv  |
