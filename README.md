@@ -588,6 +588,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Not All Attention Weights Interfere Alike: A Role-Aware Analysis of LoRA Merging](https://arxiv.org/pdf/2612.30167)| 2026 | ECCV Workshop | CLIP ViT-B/32
 | [Altair-Nidhogg: Which Model-Merging Theories Hold for a One-Pass Decision Encoder? Soups, Task Arithmetic, TIES and DARE Against Joint Training and Prediction Ensembling](https://arxiv.org/pdf/2611.27550)| 2026 | Arxiv | 
 | [What Changes in Hidden States When Model Merging Hurts Task Performance?](https://aclanthology.org/2026.aacl-long.180.pdf)| 2026 | AACL | Phi-3.5
 | [When Muon Meets Task Interference: A Spectral Perspective on Continual Learning and Model Merging](https://arxiv.org/pdf/2608.27518)| 2026 | Arxiv |
