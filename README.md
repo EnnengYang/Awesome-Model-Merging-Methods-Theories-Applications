@@ -147,6 +147,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/pdf/2612.36522)| 2026 | Arxiv | Qwen3.5 2B, 4B, 9B; [MOPD-Bench](https://github.com/aim-uofa/MOPD-Bench) |
 | [Model Merging for Medical LVLMs: A Benchmark and a Winner-Take-All Approach](https://arxiv.org/pdf/2607.15661)| 2026 | Arxiv |  
 | [merge-and-rebase](https://github.com/apanariello4/merge-and-rebase) | 2026 | Github | Codebase for model merging, task-vector transport, and configurable fine-tuning across vision and text models. It is built for fast iteration on checkpoint merging, rebasing, and evaluation workflows. Supports both Vison and Language merging.|
 | [crdt-merge](https://github.com/mgillr/crdt-merge)| 2026 | Github | CRDT-based distributed model merging with formal convergence guarantees. 25 strategies (SLERP, TIES, DARE, Fisher, evolutionary). Two-layer OR-Set architecture enabling conflict-free multi-node merge.
@@ -786,6 +787,7 @@ Thanks!
 
   | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
   | --------------- | :----: | :----: | :----: |
+  | [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/pdf/2612.36522)| 2026 | Arxiv | Qwen3.5 2B, 4B, 9B |
   | [PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models](https://arxiv.org/pdf/2611.39813)| 2026 | Arxiv | Phi-4 Mutant Ministral Qwen3-4B
   | [SuperAI: Merging Capabilities Across Heterogeneous Foundation Models](https://arxiv.org/pdf/2610.15322)| 2026 | Arxiv | Llama-3.2-3B, Qwen2.5-3B, and Pythia-2.8B
   | [Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/pdf/2610.04272)| 2026 | Arxiv | Qwen3-8B, Qwen3-1.7B, Qwen3.5-4B-Base, Ministral-3-3B-Instruct |
