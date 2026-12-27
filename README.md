@@ -358,6 +358,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: |:----: |
+| [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/pdf/2612.39741)| 2026  |Arxiv  |Qwen2.5-7B-Instruct
 | [Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking](https://arxiv.org/pdf/2612.25108)| 2026  |Arxiv  |
 | [MOST: Model Merging via Orthogonal Space Transformation](https://arxiv.org/pdf/2612.07596)| 2026  |Arxiv  | Llama-3-8B
 | [Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging](https://arxiv.org/pdf/2612.13282)| 2026  |Arxiv  |
@@ -504,6 +505,8 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [IF-Merge: Model Merging with Iterative Function-Space Feedback](https://arxiv.org/pdf/2612.32898)| 2026 | Arxiv  |
+| [CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging](https://arxiv.org/pdf/2612.38977)| 2026 | Arxiv  |Qwen3.5-9B, Gemma-4-12B-IT
 | [Error-Subspace Calibration for Multi-Task Model Merging](https://arxiv.org/pdf/2610.33483)| 2026 | Arxiv  | WizardLM-13B-V1.2, LLaMA-2-13B
 | [Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion](https://arxiv.org/pdf/2609.22886)| 2026 | Arxiv  | 
 | [DARTS: Decoder-Aware Representation Tuning via Surgery for Model Merging](https://arxiv.org/pdf/2608.28547)| 2026 | Arxiv  | Llama2-7B-Instruct (Meta), WizardMath-7B-v1.0, and Llama-2-7B-Code|
@@ -524,6 +527,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging](https://arxiv.org/pdf/2612.30663)| 2026 | Arxiv  |LLaMA-3.1-8B, Qwen2-7B
 | [The Marauder’s Map: Bézier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling](https://arxiv.org/pdf/2611.33353)| 2026 | Arxiv  |
 | [Change Partners at Every Layer: Balanced Random Regrouping for Model Merging](https://arxiv.org/pdf/2611.33308)| 2026 | Arxiv  |Qwen2-VL-7B
 | [Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/pdf/2611.25000)| 2026 | Arxiv  |
@@ -763,7 +767,8 @@ Thanks!
 #### Mixing Datasets via Model Merging
  | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
  | --------------- | :----: | :----: | :----: |
- | [MixAtlas: Uncertainty-aware Data Mixture Optimization for Multimodal LLM Midtraining]()
+ | [Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures](https://arxiv.org/pdf/2612.34421)| 2026 |  Arxiv |Ling-3.0-flash-124B, Ling-3.0-tiny-7.9B
+ | [MixAtlas: Uncertainty-aware Data Mixture Optimization for Multimodal LLM Midtraining](https://arxiv.org/abs/2604.14198)| 2026 |  Arxiv |Qwen2-7B
  | [OPTIMER: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training](https://arxiv.org/pdf/2603.28858)| 2026 |  Arxiv |Gemma 3 27B
  | [Linear Model Merging Unlocks Simple and Scalable Multimodal Data Mixture Optimization](https://arxiv.org/pdf/2602.04937)| 2026 |  Arxiv | Qwen2-VL-2B and Intern3.5-VL-2B
  | [Decouple Searching from Training: Scaling Data Mixing via Model Merging for Large Language Model Pre-training](https://arxiv.org/pdf/2602.00747)| 2026 |  Arxiv | Qwen3-1.7B
@@ -937,6 +942,7 @@ Thanks!
 
   | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
   | --------------- | :----: | :----: | :----: |
+  | [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/pdf/2612.36568)| 2026 | Arxiv | Qwen3-VL-2B-Instruct
   | [LoRAccord: Label-Free Model Merging of LoRA Adapters for Vision-Language Models Trained on Data That Cannot Be Shared](https://arxiv.org/pdf/2611.35640)| 2026 | Arxiv |Gemma-4-31B
   | [Tracing Perceptual Transfer in Vision-Language Models via Model Merging](https://arxiv.org/pdf/2612.05958)| 2026 | Arxiv |  LLaVA-8B, InternVL-8B, Qwen-VL-7B
   | [M2-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](https://arxiv.org/pdf/2612.21671)| 2026 | Arxiv | Kimi-VL-A3B-Instruct and DeepSeek-VL2- Tiny
@@ -1049,6 +1055,7 @@ Thanks!
 
   | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
   | --------------- | :----: | :----: | :----: |
+  | [CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training](CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training)| 2026  |Arxiv  | Qwen3-4B
   | [Robust and Efficient Continual Model Merging via Global Singular Subspace Separation and Restoration](https://arxiv.org/pdf/2611.10881)| 2026  |Arxiv  | LLaVA-1.5-7B 
   | [Benchmarking Data-Free Continual Model Merging for Whole-Slide Image Survival Analysis](https://arxiv.org/pdf/2610.32207)| 2026  |Arxiv  |
   | [SAFE-Merge: Data-Free Continual Model Merging with General Knowledge Preservation](https://arxiv.org/pdf/2608.01184)| 2026  |Arxiv  |
@@ -1370,6 +1377,7 @@ Thanks!
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
+| [Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging](https://arxiv.org/pdf/2612.30467)| 2026  |Arxiv  | Llama-3-8B
 | [How Language Structure Shapes Cross-Lingual Model Merging](https://arxiv.org/pdf/2612.27812)| 2026  |Arxiv  | Qwen3-1.7B-Base
 | [Model Soups for the Real World: Merging Specialists Across Data Partitions](https://arxiv.org/pdf/2612.08664)| 2026  |Arxiv  |
 | [LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR–RADAR 3D Detection](https://arxiv.org/pdf/2612.21097)| 2026  |Arxiv  |
